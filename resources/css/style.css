@@ -1,0 +1,194 @@
+/* Font base */
+* {
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    background-color: #fef9f5;
+    min-height: 100vh;
+    min-width: 100vw;
+    background: url("../../public/media/christmas-background.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* Navbar */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #ffcc66;
+    color: #8b0000;
+}
+
+.navbar-brand,
+.nav-link {
+    color: #8b0000 !important;
+    font-weight: 600;
+}
+
+/* Header */
+
+/* Titolo h1 - Font Natale */
+.h1-homepage {
+    font-family: "Mountains of Christmas", serif;
+    color: #ffcc66;
+    text-shadow: 2px 2px 2px rgba(255, 204, 102, 0.5);
+    margin-top: 150px;
+    margin-bottom: 30px;
+}
+
+.h1-articles {
+    font-family: "Mountains of Christmas", serif;
+    color: rgb(255, 204, 102);
+    margin-top: 50px;
+}
+
+.subtitle-articles {
+    font-family: "Mountains of Christmas", serif;
+    color: rgba(255, 204, 102, 0.7);
+}
+
+.container-index {
+    margin-top: 100px;
+}
+
+.card-index {
+    border: 2px solid rgb(255, 204, 102);
+    min-height: 450px;
+}
+
+.card-img-top {
+    object-fit: cover;
+    height: 250px;
+    width: 100%;
+}
+
+.btn-index {
+    background-color: #bd1721;
+    color: #ffcc66;
+    border-radius: 8px;
+    border: 1px solid #ffcc66;
+    transition: background 0.5s;
+}
+
+.header-show {
+    margin-bottom: 50px;
+}
+
+.title-show {
+    color: #ffcc66;
+    font-family: "Mountains of Christmas", serif;
+    margin-top: 30px;
+}
+
+.text-show {
+    color: #ffcc66;
+    font-size: 1.25rem;
+}
+
+.img-show {
+    border: 4px solid #ffcc66;
+}
+
+.btn-show {
+    background-color: #ffcc66;
+    color: #8b0000;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.btn-show:hover {
+    color: #ffcc66;
+}
+
+@media (max-width: 600px) {
+    body {
+        background: url("../../public/media/christmas-smartphone.jpg");
+        background-position: right;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-attachment: fixed;
+    }
+
+    .navbar {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background-color: #8b0000;
+        color: rgb(139, 0, 0);
+    }
+
+    .navbar-brand,
+    .nav-link {
+        color: white !important;
+        font-weight: 600;
+    }
+
+    .h1-homepage {
+        font-family: "Mountains of Christmas", serif;
+        color: white;
+        text-shadow: 2px 2px 4px rgba(255, 204, 102, 0.5);
+        margin-top: 150px;
+        margin-bottom: 30px;
+    }
+
+    .h1-articles {
+        font-family: "Mountains of Christmas", serif;
+        color: white;
+        text-shadow: 2px 2px 4px rgba(255, 204, 102, 0.5);
+        margin-top: 20px;
+        margin-bottom: 30px;
+    }
+
+    .subtitle-articles {
+        font-family: "Mountains of Christmas", serif;
+        color: white;
+    }
+    .container-index {
+        margin-top: 30px;
+        margin-bottom: 10px;
+    }
+
+    .card-index {
+        border: 2px solid #8b0000;
+    }
+
+    .btn-index {
+        background-color: #8b0000;
+        color: white;
+        border-radius: 8px;
+        border: 1px solid #8b0000;
+    }
+
+    .bg-text-show {
+        background-color: #8b0000;
+        margin-bottom: 10px;
+        border: 2px solid #8b0000;
+        border-radius: 8px;
+    }
+
+    .title-show {
+        color: white;
+        font-family: "Mountains of Christmas", serif;
+        margin-top: 30px;
+    }
+
+    .text-show {
+        color: white;
+        font-size: 1.25rem;
+    }
+
+    .img-show {
+        border: 2px solid #8b0000;
+    }
+
+    .btn-show {
+        background-color: white;
+        color: #8b0000;
+    }
+}
